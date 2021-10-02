@@ -10,17 +10,6 @@ I am a self-educated developer who enjoyed discovering and trying new things. Wh
 - :dart: 2021 Goals: try to make sense of all the information I've taken in the last 6 months :sweat_smile:
 - :eyes: Fun fact: I am really good at skipping rope :speak_no_evil:
 
-### Spotify Playing 🎧
-
-[![Spotify](https://spotify-streamer.vercel.app/api/spotify)](https://open.spotify.com/user/mvdhaeze)
-
-### Connect with me:
-
-<!-- [<img align="left" alt="MaximeVDH.com" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website] -->
-
-[<img align="left" alt="MaximeVDH | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-<br />
 
 ### Languages and Tools:
 
