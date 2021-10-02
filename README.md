@@ -49,12 +49,6 @@ I am a self-educated developer who enjoyed discovering and trying new things. Wh
 <br />
 
 <br />
-<details>
-  <summary>:zap: Github Stats</summary>
-
-  <img align="left" alt="MaximeVDH's Github Stats" src="https://github-readme-stats-iota-silk.vercel.app/api?username=MVDHaeze&show_icons=true&hide_border=true" />
-
-</details>
 
 <!-- [website]: https://maximevdh.com
 [formulaOne]: https://formulanalytics.com -->
