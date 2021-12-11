@@ -1,4 +1,4 @@
-I am a self-educated developer who enjoyed discovering and trying new things. When the pandemic hit, I decided to jump and take some time to invest myself more on web development and graphic design. Before that, I worked 3 years as project manager on digital topics.
+I am a self-educated developer who enjoyed discovering and trying new things. When the pandemic hit, I decided to jump and take some time to invest myself more on web development and graphic design. Before that, I worked 3 years as business analyst on data related topics.
 
 > Twenty years from now you will be more disappointed by the things you didn't do than by the ones you did do. So, throw off the bowlines. Sail away from the safe harbor. Catch the trade winds in you sails. Explore. Dream. Discover. **H. Jackson Brown Jr.**
 
