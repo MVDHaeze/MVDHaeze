@@ -1,27 +1,22 @@
 <h1 align="center">Hi 👋, I’m Maxime Vanden Haezevelde</h1>
 
-<h3 align="center"> Statistics Student based in Belgium 🇧🇪 | Aspiring Data Scientist </h3>
+<h3 align="center"> Statistics student based in Belgium 🇧🇪 | Aspiring Data Scientist </h3>
+
 - 🌱 I’m currently learning **XGBoost, Graph Analysis and containerization with Docker**
 
 ## PROJECTS
 
-| **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) | *2026 – 2027 (ongoing)* |
-|:--|--:|
-
+ **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
 `Wavelets` `CART` `Non-Parametric` - `NumPy`
 
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets
 
-| **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FC-Concept2) | *2026 – 2027 (ongoing)* |
-|:--|--:|
-
+ **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FC-Concept2) \| *2026 – 2027 (ongoing)*  
 `Functional Data` `Clustering` - `SciPy` `scikit-learn`
 
-Modelled force curves from Concept2 rowing strokes as functional data in Python, clustering stroke shapes to detect fatigue over a session and poor techniques
+Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect fatigue over time and poor techniques drift within session
 
-| **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) | *2026* |
-|:--|--:|
-
+ **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
 `System Identification` `Time Series` - `statsmodels` `PyTorch`
 
 Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python
