@@ -1,39 +1,32 @@
-$$\Large \textbf{Hi 👋, I’m Maxime Vanden Haezevelde}$$
+<h1 align="center">Hi 👋, I’m Maxime Vanden Haezevelde</h1>
 
-$$\color{#8b949e} \textbf{Statistics Student based in Belgium 🇧🇪 | Aspiring Data Scientist}$$
+<h3 align="center"> Statistics Student based in Belgium 🇧🇪 | Aspiring Data Scientist </h3>
+- 🌱 I’m currently learning **XGBoost, Graph Analysis and containerization with Docker**
 
-$$\textbf{🌱 I’m currently learning XGBoost, Graph Analysis and containerization with Docker}$$
+## PROJECTS
 
----
-
-$$\large \textbf{PROJECTS}$$
-
----
-
-| **Adaptive Unbalanced Haar Transform** $\vert$ [*Repo ↗*](https://github.com/MVDHaeze/AUHT) | $\color{#3b82c4}\text{2026 – 2027 (ongoing)}$ |
+| **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) | *2026 – 2027 (ongoing)* |
 |:--|--:|
 
-$\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{Wavelets}}$ $\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{CART}}$ $\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{Non-Parametric}}$ $\color{#8b949e}\boxed{\small\vphantom{Mgpyj(}\text{NumPy}}$
+`Wavelets` `CART` `Non-Parametric` - `NumPy`
 
-Master thesis: Designed multiresolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets
+Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets
 
-| **Concept2 Rowing Force Curve Analysis** $\vert$ [*Repo ↗*](https://github.com/MVDHaeze/FC-Concept2) | $\color{#3b82c4}\text{2026 – 2027 (ongoing)}$ |
+| **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FC-Concept2) | *2026 – 2027 (ongoing)* |
 |:--|--:|
 
-$\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{Functional Data}}$ $\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{Clustering}}$ $\color{#8b949e}\boxed{\small\vphantom{Mgpyj(}\text{SciPy}}$ $\color{#8b949e}\boxed{\small\vphantom{Mgpyj(}\text{scikit-learn}}$
+`Functional Data` `Clustering` - `SciPy` `scikit-learn`
 
-Modeled force curves from Concept2 rowing strokes as functional data in Python, clustering stroke shapes to detect fatigue over a session and poor techniques
+Modelled force curves from Concept2 rowing strokes as functional data in Python, clustering stroke shapes to detect fatigue over a session and poor techniques
 
-| **Nonlinear Autoregressive Exogenous Model Identification (NARX)** $\vert$ [*Repo ↗*](https://github.com/MVDHaeze/NARX) | $\color{#3b82c4}\text{2026}$ |
+| **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) | *2026* |
 |:--|--:|
 
-$\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{System Identification}}$ $\color{#3b82c4}\boxed{\small\vphantom{Mgpyj(}\textbf{Time Series}}$ $\color{#8b949e}\boxed{\small\vphantom{Mgpyj(}\text{statsmodels}}$ $\color{#8b949e}\boxed{\small\vphantom{Mgpyj(}\text{PyTorch}}$
+`System Identification` `Time Series` - `statsmodels` `PyTorch`
 
 Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python
 
----
-
-$$\large \textbf{Languages and Tools:}$$
+## Languages and Tools:
 
 ![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff) ![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)
 
