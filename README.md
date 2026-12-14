@@ -4,24 +4,45 @@
 
 - 🌱 I’m currently learning **XGBoost, Graph Analysis and containerization with Docker**
 
-## PROJECTS
+## 🔬 Projects
 
  **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
-`Wavelets` `CART` `Non-Parametric` - `NumPy`
+`Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
 
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets
 
- **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FC-Concept2) \| *2026 – 2027 (ongoing)*  
-`Functional Data` `Clustering` - `SciPy` `scikit-learn`
+ **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)*  
+`Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
 
-Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect fatigue over time and poor techniques drift within session
+Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique (within session) and early sign of over-training fatigue (across sessions).
 
  **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
-`System Identification` `Time Series` - `statsmodels` `PyTorch`
+`System Identification` `Time Series` - `statsmodels` `scikit-learn` `PyTorch`
 
 Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python
 
-## Languages and Tools:
+<!-- **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+`CART` `Graph Analysis` - `XGB` `NetworkX`
+
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. -->
+
+<!-- **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*]() \| *2026*   
+`Ranking Engine` - `DuckDB` `Polars` `SciPy` `Docker` `Streamlit`
+
+Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
+**Main goal** was to experiment on execution speed leveraging DuckDB, Polars and sparse matrix computation -->
+
+## 📖 Coursework
+- *STAT-F-404: Graduate Statistics*					
+- *STAT-F-407 Stochastic Models*
+- *STAT-F-428 Bayesian Statistics*
+- *INFO-F-422 Statistical foundations of machine learning*
+- *STAT-F-600 Multivariate and high-dimensional statistics*
+- *STAT-F-427 Méthodes non paramétriques*
+- *...*			
+
+
+## 🔨 Languages and Tools:
 
 ![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff) ![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff) ![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)
 
