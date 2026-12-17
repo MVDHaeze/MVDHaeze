@@ -1,22 +1,22 @@
 <h1 align="center">Hi 👋, I’m Maxime Vanden Haezevelde</h1>
 
-<h3 align="center"> Statistics student based in Belgium 🇧🇪 | Aspiring Data Scientist </h3>
+<h3 align="center"> Statistics student based in Belgium 🇧🇪  | Aspiring Data Scientist </h3>
 
 - 🌱 I’m currently learning **XGBoost, Graph Analysis and containerization with Docker**
 
-## 🔬 Projects
+## 🛠️  Projects
 
- **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
+🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
 `Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
 
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets
 
- **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)*  
+🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)*  
 `Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
 
 Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique (within session) and early sign of over-training fatigue (across sessions).
 
- **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
+🤖   **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
 `System Identification` `Time Series` - `statsmodels` `scikit-learn` `PyTorch`
 
 Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python
@@ -26,11 +26,11 @@ Course project: identified an unknown multi-input multi-output (MIMO) system fro
 
 I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. -->
 
-<!-- **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*]() \| *2026*   
-`Ranking Engine` - `DuckDB` `Polars` `SciPy` `Docker` `Streamlit`
+🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
+`Ranking Engine` - `DuckDB` `Polars` `SciPy` `Streamlit`
 
 Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
-**Main goal** was to experiment on execution speed leveraging DuckDB, Polars and sparse matrix computation -->
+**Main goal** was to experiment on execution speed leveraging DuckDB, Polars and sparse matrix computation
 
 ## 📖 Coursework
 - *STAT-F-404: Graduate Statistics*					
