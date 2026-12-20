@@ -32,16 +32,24 @@ Course project: identified an unknown multi-input multi-output (MIMO) system fro
 Containerized Resnet18 Model (Accuracy: 90.7%) deployed on EC2 with FastAPI on a Streamlit app  
 **Learning**: experiment MLOps from model training to deployment
 
-<!-- **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
-`CART` `Graph Analysis` - `XGB` `NetworkX`
-
-I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. -->
-
 🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
 `Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
 
 Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
 **Learning**: optimize on execution speed leveraging DuckDB, Polars and sparse matrix computation
+
+<!-- **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+`CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
+
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. -->
+
+<!-- **Un truc en biostat ca me tente bien** \| [*Repo ↗*]() \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+
+-->
+
+<!-- **un truc avec un llm pcq c'est un requirement dorenavant** \| [*Repo ↗*]() \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+
+-->
 
 ## 📖 Coursework
 - *STAT-F-404: Graduate Statistics*					
