@@ -26,11 +26,11 @@ Force curves analysis from Concept2 rowing strokes as functional data in Python,
 Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python  
 **Learning**: get a better understanding of neural networks with PyTorch
 
-🌭   **SeeFood App - _Silicon Valley_ inspired Image Classifier** \| [*Repo ↗*](https://github.com/MVDHaeze/SVIC-ML) ~~[*Demo ↗*]()~~ \| *2026*  
+🌭   **SeeFood App - _Silicon Valley_ inspired Image Classifier** \| [*Repo ↗*](https://github.com/MVDHaeze/SVIC-ML) [*Demo ↗*](https://svic-app-seefood.streamlit.app/) \| *2026*  
 `Classification` `Images` - `PyTorch` `PyTorchVision` - `Docker` `FastAPI` `Streamlit`
 
 Containerized Resnet18 Model (Accuracy: 90.7%) deployed with FastAPI on a Streamlit app  
-**Learning**: experiment MLOps from model training to deployment
+**Learning**: experiment with models inference through API
 
 🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
 `Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
