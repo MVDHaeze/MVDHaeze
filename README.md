@@ -6,50 +6,28 @@
 - 🕹️  I'm currently playing with **XGBoost and Graph Analysis**
 - 🔎  I'm currently exploring **LLM tool calling and MCP**
 
-## 🛠️  Projects
+## 🛠️  Highlighted Projects
 
 🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
 `Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
 
+
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets  
 **Learning**: research on computational statistics is fun 😆 
 
-🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2027 (tbc)*  
+🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)*    
 `Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
 
 Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique  (within session) and early sign of over-training fatigue (across sessions).  
 **Learning**: plan and adjusts my performance during rowing season
 
-🤖   **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
-`System Identification` `Time Series` - `statsmodels` `scikit-learn` `PyTorch`
-
-Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python  
-**Learning**: get a better understanding of neural networks with PyTorch
-
-🌭   **SeeFood App - _Silicon Valley_ inspired Image Classifier** \| [*Repo ↗*](https://github.com/MVDHaeze/SVIC-ML) [*Demo ↗*](https://svic-app-seefood.streamlit.app/) \| *2026*  
-`Classification` `Images` - `PyTorch` `PyTorchVision` - `Docker` `FastAPI` `Streamlit`
-
-Containerized Resnet18 Model (Accuracy: 90.7%) deployed with FastAPI on a Streamlit app  
-**Learning**: experiment with models inference through API
-
-🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
-`Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
-
-Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
-**Learning**: optimize on execution speed leveraging DuckDB, Polars and sparse matrix computation
-
-<!-- **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+**Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| *2026 – 2027 (ongoing)*   
 `CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
 
-I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. -->
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations.
 
-<!-- **Un truc en biostat ca me tente bien** \| [*Repo ↗*]() \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
+[Complete list](#-repositories)
 
--->
-
-<!-- **un truc avec un llm pcq c'est un requirement dorenavant** \| [*Repo ↗*]() \| [*Demo ↗*]() \| *2026 – 2027 (ongoing)*   
-
--->
 
 ## 📖 Coursework
 - *STAT-F-404: Graduate Statistics*					
@@ -74,3 +52,46 @@ I have roughly 400 books in my reading list and face decision paralysis whenever
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?logo=Firebase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white)
 
 ![Arduino](https://img.shields.io/badge/Arduino-008184.svg?logo=arduino) ![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=fff) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
+
+## 📁 Repositories
+
+🤖   **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
+`System Identification` `Time Series` - `statsmodels` `scikit-learn` `PyTorch`
+
+Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python  
+**Learning**: get a better understanding of neural networks with PyTorch
+
+🌭   **SeeFood App - _Silicon Valley_ inspired Image Classifier** \| [*Repo ↗*](https://github.com/MVDHaeze/SVIC-ML) [*Demo ↗*](https://svic-app-seefood.streamlit.app/) \| *2026*  
+`Classification` `Images` - `PyTorch` `PyTorchVision` - `Docker` `FastAPI` `Streamlit`
+
+Containerized Resnet18 Model (Accuracy: 90.7%) deployed with FastAPI on a Streamlit app  
+**Learning**: experiment with models inference through API
+
+🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
+`Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
+
+Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
+**Learning**: optimize on execution speed leveraging DuckDB, Polars and sparse matrix computation
+
+🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
+`Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
+
+Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
+**Learning**: optimize on execution speed leveraging DuckDB, Polars and sparse matrix computation
+
+🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
+`Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
+
+Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets  
+**Learning**: research on computational statistics is fun 😆 
+
+🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2027 (tbc)*  
+`Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
+
+Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique  (within session) and early sign of over-training fatigue (across sessions).  
+**Learning**: plan and adjusts my performance during rowing season
+
+**Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| *2026 – 2027 (ongoing)*   
+`CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
+
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations.
