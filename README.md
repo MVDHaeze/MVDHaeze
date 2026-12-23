@@ -4,27 +4,23 @@
 
 - 📖  I'm currently studying **conformal prediction and knockoff filtering**
 - 🕹️  I'm currently playing with **XGBoost and Graph Analysis**
-- 🔎  I'm currently exploring **LLM tool calling and MCP**
 
 ## 🛠️  Highlighted Projects
 
 🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
 `Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
 
-
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets  
-**Learning**: research on computational statistics is fun 😆 
 
-🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)*    
+🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)* 
 `Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
 
 Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique  (within session) and early sign of over-training fatigue (across sessions).  
-**Learning**: plan and adjusts my performance during rowing season
 
-**Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| *2026 – 2027 (ongoing)*   
+📘  **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| *2026 (ongoing)*   
 `CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
 
-I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations.
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. 
 
 [Complete list](#-repositories)
 
@@ -61,49 +57,35 @@ I have roughly 400 books in my reading list and face decision paralysis whenever
 🤖   **Nonlinear Autoregressive Exogenous Model Identification (NARX)** \| [*Repo ↗*](https://github.com/MVDHaeze/NARX) \| *2026*  
 `System Identification` `Time Series` - `statsmodels` `scikit-learn` `PyTorch`
 
-Course project: identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python  
-**Learning**: get a better understanding of neural networks with PyTorch
+Identified an unknown multi-input multi-output (MIMO) system from simulated data by fitting a NARX model in Python using neural network (course project)
 
 🌭   **SeeFood App - _Silicon Valley_ inspired Image Classifier** \| [*Repo ↗*](https://github.com/MVDHaeze/SVIC-ML) [*Demo ↗*](https://svic-app-seefood.streamlit.app/) \| *2026*  
 `Classification` `Images` - `PyTorch` `PyTorchVision` - `Docker` `FastAPI` `Streamlit`
 
-Containerized Resnet18 Model (Accuracy: 90.7%) deployed with FastAPI on a Streamlit app  
-**Main Learning**: implement models inference from a docker image through API
+Containerized Resnet18 Model (Accuracy: 90.7%) with model inference through the duo Docker/FastAPI (accessible from a Streamlit app)
 
 🎵  **Spotify Million Playlist** \| [*Repo ↗*](https://github.com/anaHue/Info_H600_Project) \| *2026*   
 `Ranking Engine` `Tabular Data` - `SciPy` `NumPy` - `Dask`
 
-Course project: develop a system for the task of automatic playlist continuation. Given a set of playlist features, the system generate a list of recommended tracks that can be added to that playlist  
-**Main Learning**: played with parallelization and distributed system using Dask cluster
+Develop a system for the task of automatic playlist continuation using parallalelization and distributed systems. Given a set of playlist features, the system generate a list of recommended tracks that can be added to that playlist. (course project)
 
 🎵  **Spotify Playlist Continuation** \| [*Repo ↗*](https://github.com/MVDHaeze/SpotifyReco-Demo) \| [*Demo ↗*](https://spotifyreco-demo-h600.streamlit.app/) \| *2026*   
 `Ranking Engine` `Tabular Data` - `SciPy` `DuckDB` `Polars` - `Streamlit`
 
-Following previously mentionned course project, I wanted to have a very basic interactive mock-up on which users could search tracks, get recommendations and export the playlist to their Spotify account.  
+Following previously mentionned course project, I wanted to have a very basic interactive mock-up on which users could search tracks, get recommendations and export the playlist to their Spotify account.  I wanted to test also what could be done regarding execution speed leveraging DuckDB, Polars and sparse matrix computation  
 Prediction of 500 tracks based on 5 selected songs (sampled from 2.2m unique tracks). Implemented in Python using a basic cosine similarity (*R-precision: 0.1407, NDCG@500: 0.3017*)  
-**Main learning**: optimize on execution speed leveraging DuckDB, Polars and sparse matrix computation
 
-🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
+ 🔬 **Adaptive Unbalanced Haar Transform** \| [*Repo ↗*](https://github.com/MVDHaeze/AUHT) \| *2026 – 2027 (ongoing)*  
 `Wavelets` `CART` `Non-Parametric` - `NumPy` `SciPy` `statsmodels`
 
 Master thesis: Designed multi-resolution trees for 2D line singularity identification with a tailor-made information criterion, implemented in Python as a fine-to-coarse CART based on wavelets  
-**Main Learning**: research on computational statistics is fun 😆 
 
 🚣  **Concept2 Rowing Force Curve Analysis** \| [*Repo ↗*](https://github.com/MVDHaeze/FCC2) \| *2026 – 2027 (ongoing)* 
 `Functional Data` `Clustering` - `SciPy` `statsmodels` `scikit-learn`
 
 Force curves analysis from Concept2 rowing strokes as functional data in Python, clustering session stroke shapes to detect suboptimal rowing technique  (within session) and early sign of over-training fatigue (across sessions).  
-**Main Learning**: plan and adjusts my performance during rowing season
 
 📘  **Library Analysis & Recommendation Engine** \| [*Repo ↗*](https://github.com/MVDHaeze/BB-Graph) \| *2026 (ongoing)*   
 `CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
 
-I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations.  
-**Main Learning**
-
-🧰  **Spotify Playlist Tool Calling** \| [*Repo ↗*](https://github.com/MVDHaeze/SpoTC) \| *2026 (ongoing)*   
-`CART` `Graph Analysis` `Tabular` - `XGB` `NetworkX` - `Streamlit`
-
-Leveraging my recent familiarity with the Spotify API, I wanted to explore tool calling with my local LLM.  
-It allows to create playlists and export them to your Spotify account.
-**Main Learning**: well.. how basic tool calling works.
+I have roughly 400 books in my reading list and face decision paralysis whenever I have to choose the next one to read. I analysed graph structure within my readings and created a small engine to promote the next top 3 recommendations. 
